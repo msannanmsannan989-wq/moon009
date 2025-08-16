@@ -1,0 +1,2 @@
+// This file will automatically collect errors during bot operation
+// Ensure proper write permissions: chmod 664 error.log
